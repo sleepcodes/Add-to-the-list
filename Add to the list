@@ -1,0 +1,8 @@
+#add to the list
+tree = []
+tree.append("T")
+print(tree)
+tree.extend(["R", "E"])
+print(tree)
+tree.append("E")
+print(tree)
